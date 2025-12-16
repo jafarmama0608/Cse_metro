@@ -1,4 +1,5 @@
-qr code
+qrcode
 uuid
 gtts
 streamlit
+
